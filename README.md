@@ -26,4 +26,4 @@ I am a results-driven **Data Analyst** passionate about turning complex, raw dat
 *   📧 Reach out via email: ilesanmimargaret44@gmail.com
 
 ---
-⚡ *“Transforming messy data into clear, actionable business st
+⚡ *“Transforming messy data into clear, actionable business strategies."*
